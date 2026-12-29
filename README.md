@@ -1,0 +1,2 @@
+# static-pages
+Site assets
